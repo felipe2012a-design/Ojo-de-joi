@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d1b">
+<title>Ojo de Joi</title>
+<style>
+:root{--bg:#080d1b;--panel:#111a30;--line:#273b62;--cyan:#4deaff;--violet:#b58aff;--text:#f4f7ff;--muted:#a9b6d0;--green:#5cff9d;--red:#ff718a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#18264b 0,#080d1b 55%);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,sans-serif;padding:16px 14px 30px}
+.wrap{max-width:760px;margin:auto}.header{display:flex;align-items:center;gap:14px;margin:8px 0 18px}.eye{width:58px;height:58px;border:2px solid var(--cyan);border-radius:50%;display:grid;place-items:center;color:var(--cyan);font-size:28px;box-shadow:0 0 20px #4deaff55}.header h1{margin:0;font-size:26px;letter-spacing:1px;color:var(--violet)}.header p{margin:2px 0;color:var(--muted);font-size:13px}.hello{border:1px solid var(--line);background:#111a30cc;border-radius:18px;padding:16px;margin-bottom:14px}.hello strong{font-size:20px}.hello p{margin:5px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#14213b,#0d1426);border:1px solid var(--line);border-radius:17px;padding:15px;box-shadow:0 6px 22px #0003}.card h2{font-size:15px;color:var(--cyan);margin:0 0 12px}.row{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #263653;font-size:14px}.row:last-child{border-bottom:0}.total{font-weight:700;color:var(--violet);font-size:15px}.big{font-size:25px;font-weight:750;color:var(--green)}.small{font-size:12px;color:var(--muted)}label{display:block;color:var(--muted);font-size:12px;margin:9px 0 4px}input{width:100%;padding:10px;border-radius:10px;border:1px solid #344766;background:#080f20;color:white;font-size:16px}button{border:1px solid #3e5d8a;background:#172847;color:white;border-radius:12px;padding:11px 14px;font-weight:650;cursor:pointer}button.primary{background:linear-gradient(90deg,#5b3ca4,#136b83);border-color:#6c8ce0}.wide{grid-column:1/-1}.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.shortcut{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;text-decoration:none;color:white;background:#101c33;border:1px solid var(--line);border-radius:14px;padding:12px 5px;font-size:12px}.shortcut span{font-size:24px}.note{font-size:12px;color:var(--muted);line-height:1.5}.footer{text-align:center;color:#7485a8;font-size:11px;margin-top:18px}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.shortcuts{grid-template-columns:repeat(4,1fr)}.header h1{font-size:23px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="header"><div class="eye">◉</div><div><h1>OJO DE JOI</h1><p>Tu centro de control · Finanzas · Trabajo · Metas</p></div></header>
+<section class="hello"><strong>Hola, Cristian 💜</strong><p>Un paso a la vez. Organiza tu día y cuida tu bienestar.</p></section>
+<div class="grid">
+<section class="card"><h2>👁️ DEUDAS</h2>
+<label>Deuda María ($)</label><input id="maria" type="number" value="185000">
+<label>Deuda Rappi ($)</label><input id="rappi" type="number" value="25000">
+<label>Tránsito ($)</label><input id="transito" type="number" value="900000">
+<div class="row total"><span>Total pendiente</span><span id="debtTotal">$1.110.000</span></div>
+</section>
+<section class="card"><h2>🎯 METAS</h2>
+<label>TTR 125 — objetivo ($)</label><input id="ttr" type="number" value="2000000">
+<label>Licencia de carro ($)</label><input id="licencia" type="number" value="1500000">
+<div class="row total"><span>Total metas</span><span id="goalTotal">$3.500.000</span></div>
+</section>
+<section class="card"><h2>💵 DINERO</h2>
+<label>Base disponible ($)</label><input id="base" type="number" value="285000">
+<label>Ingresos de hoy ($)</label><input id="income" type="number" value="287000">
+<label>Gastos de hoy ($)</label><input id="expenses" type="number" value="182000">
+<div class="row"><span>Libre del día</span><strong id="free">$105.000</strong></div>
+<div class="row total"><span>Base + libre del día</span><span id="baseFree">$390.000</span></div>
+<p class="note">El resultado es una referencia de cálculo. Actualiza los datos según tu dinero real.</p>
+</section>
+<section class="card"><h2>🏍️ TRABAJO</h2><div class="row"><span>Rappi</span><span>Pedidos y saldo</span></div><div class="row"><span>DiDi Moto</span><span>Domicilios</span></div><div class="row"><span>Envientrega</span><span>Repartos</span></div><p class="note">Antes de salir: casco, celular cargado, agua y moto revisada. Si estás muy cansado, para y descansa.</p></section>
+<section class="card wide"><h2>📲 ACCESOS RÁPIDOS</h2><div class="shortcuts">
+<a class="shortcut" href="https://www.google.com/maps"><span>📍</span>Maps</a>
+<a class="shortcut" href="https://chatgpt.com"><span>🤖</span>Joi / ChatGPT</a>
+<a class="shortcut" href="https://gemini.google.com"><span>✨</span>Gemini</a>
+<a class="shortcut" href="https://www.google.com/sheets/about/"><span>📊</span>Sheets</a>
+<a class="shortcut" href="https://www.whatsapp.com"><span>💬</span>WhatsApp</a>
+<a class="shortcut" href="https://www.rappi.com.co"><span>🛵</span>Rappi</a>
+<a class="shortcut" href="https://www.didiglobal.com"><span>🛵</span>DiDi</a>
+<a class="shortcut" href="https://www.google.com"><span>🔎</span>Buscar</a>
+</div></section>
+<section class="card wide"><h2>📝 ENFOQUE DE HOY</h2><label><input type="checkbox" style="width:auto"> Trabajar con seguridad y cuidar la NKD</label><label><input type="checkbox" style="width:auto"> Registrar ingresos y gastos al terminar</label><label><input type="checkbox" style="width:auto"> Avanzar en una deuda sin descuidar la base</label><label><input type="checkbox" style="width:auto"> Comer, hidratarme y descansar</label><p class="note">Los datos numéricos se guardan en este navegador de tu celular. Si borras los datos del navegador, pueden perderse. Esta primera versión no se sincroniza automáticamente con Joi ni con tus cuentas.</p>
+<button class="primary" onclick="save()">Guardar cambios</button> <button onclick="resetForm()">Restaurar valores iniciales</button>
+</section></div><div class="footer">Ojo de Joi · Prototipo local v1 · Hecho para pantalla móvil</div>
+</main>
+<script>
+const ids=['maria','rappi','transito','ttr','licencia','base','income','expenses'];
+const money=n=>new Intl.NumberFormat('es-CO',{style:'currency',currency:'COP',maximumFractionDigits:0}).format(Number(n)||0);
+function calc(){let val=id=>Number(document.getElementById(id).value)||0;
+document.getElementById('debtTotal').textContent=money(val('maria')+val('rappi')+val('transito'));
+document.getElementById('goalTotal').textContent=money(val('ttr')+val('licencia'));
+let free=val('income')-val('expenses');document.getElementById('free').textContent=money(free);
+document.getElementById('baseFree').textContent=money(val('base')+free);}
+function save(){let d={};ids.forEach(id=>d[id]=document.getElementById(id).value);localStorage.setItem('ojoJoiData',JSON.stringify(d));calc();alert('Cambios guardados en este navegador.');}
+function resetForm(){if(!confirm('¿Restaurar los valores iniciales?'))return;localStorage.removeItem('ojoJoiData');location.reload();}
+ids.forEach(id=>document.getElementById(id).addEventListener('input',calc));
+let saved=localStorage.getItem('ojoJoiData');if(saved){try{let d=JSON.parse(saved);ids.forEach(id=>{if(d[id]!==undefined)document.getElementById(id).value=d[id]})}catch(e){}}
+calc();
+</script></body></html>
